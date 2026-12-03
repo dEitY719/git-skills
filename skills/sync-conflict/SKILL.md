@@ -1,6 +1,7 @@
 ---
 name: sync-conflict
 description: Resolve a git sync merge conflict, finish the sync, then review the root cause and file a prevention issue if the pattern will repeat. Use when git sync stops at 'merge conflict' or the user says 'conflict 해결해', 'git sync 완료해', '충돌 발생, 해결해'.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob
 ---
